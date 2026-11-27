@@ -1,0 +1,63 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+:root{
+    --bs-font-family:"Inter", sans-serif;
+    --color-shadow:#8EADD53D;
+    --color-buttom:#8EADD5;
+    --color-backgraound:#F6F6F6;
+}
+.f-inter{
+    font-family: var(--bs-font-family);
+}
+.bg-color{
+    background-color: var(--color-shadow);
+    filter: blur(120px);
+    width: 450px;
+    height: 450px;
+}
+.bg-btn{
+    background-color: var(--color-buttom);
+}
+.bg-card{
+    background-color: var(--color-backgraound);
+}
+.fs-14{
+    font-size: 0.95rem;
+}
+.fs-64{
+    font-size: 3.8rem;
+}
+.fs-btn{
+    font-size: 14px;
+    padding: 8px 24px;
+    line-height: 27.5px;
+}
+.card-img{
+    width: 129px;
+    height: 129px;
+    object-fit: cover;
+}
+#carouselCard .carousel-indicators [ data-bs-target]{
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: transparent;
+    border: 2px solid #8EADD5;
+    margin: 0 6px;
+}
+#carouselCard .carousel-indicators .active{
+background-color: #8EADD5;
+}
+
+@media screen and (min-width:768px) {
+    .fs-btn{
+    font-size: 16px;
+    padding: 10px 31px;
+
+    }
+    
+}
